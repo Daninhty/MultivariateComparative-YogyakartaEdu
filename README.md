@@ -35,6 +35,9 @@ The project includes the following main components:
 ---
 
 ## 🚀 Technologies & Frameworks
+- **Microsoft Excel**
+  - Questionnaire design and raw data entry  
+  - Preliminary data cleaning before statistical analysis in R 
 - **R Programming**  
   - `psych` (Cronbach’s Alpha, reliability analysis)  
   - `MVN`, `MVTests` (assumption testing)  
